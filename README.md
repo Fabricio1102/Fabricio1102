@@ -142,13 +142,13 @@ Estou aberta a **aprender com a comunidade**, trocar ideias e colaborar em proje
 
 <div align="center">
 
-<a href="https://github.com/SEU-USUARIO">
+<a href="https://github.com/fabricio1102">
   <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=0D1117&color=00F5FF" alt="GitHub"/>
 </a>
 <a href="https://www.linkedin.com/in/SEU-LINKEDIN">
   <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0D1117&color=0A66C2" alt="LinkedIn"/>
 </a>
-<a href="mailto:SEU-EMAIL@exemplo.com">
+<a href="mailto:fabricio_m_ribeiro@estudante.sesisenai.org.br">
   <img src="https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge&logo=gmail&logoColor=FF00E5&labelColor=0D1117&color=FF00E5" alt="E-mail"/>
 </a>
 
