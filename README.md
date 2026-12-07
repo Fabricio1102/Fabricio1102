@@ -1,16 +1,161 @@
-## Hi there 👋
+<!-- ⚠️ Troque SEU-USUARIO pelo seu nome de usuário do GitHub (em todos os lugares) -->
 
-<!--
-**Fabricio1102/Fabricio1102** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:7B2FFF,100:FF00E5&height=220&section=header&text=Ada%20Lovelace&fontSize=70&fontColor=ffffff&fontAlignY=38&desc=Dev%20em%20forma%C3%A7%C3%A3o%20%E2%80%A2%20Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20IA&descSize=20&descAlignY=60&animation=fadeIn" alt="Cabeçalho neon" width="100%"/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Ol%C3%A1%2C+mundo!+Eu+sou+a+Ada+%F0%9F%91%8B;Estudante+de+Inform%C3%A1tica+para+Internet+%40+SENAI+Floripa;Construindo+sites+e+sistemas+web+%F0%9F%9A%80;JavaScript+%7C+HTML+%7C+CSS+%F0%9F%92%BB;Explorando+Web%2C+Mobile+e+IA+%F0%9F%A4%96;Aprendendo+todos+os+dias%2C+um+commit+por+vez+%E2%9C%A8" alt="Animação de digitação" />
+</a>
+
+<br/>
+
+<img src="https://img.shields.io/badge/📍_Florianópolis-SC-0D1117?style=for-the-badge&labelColor=0D1117&color=00F5FF" alt="Localização"/>
+<img src="https://img.shields.io/badge/🎓_SENAI-Técnico_em_Informática_para_Internet-0D1117?style=for-the-badge&labelColor=0D1117&color=FF00E5" alt="Curso"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=SEU-USUARIO&label=Visitas+no+perfil&color=00F5FF&style=for-the-badge&labelColor=0D1117" alt="Contador de visitas"/>
+
+</div>
+
+<br/>
+
+---
+
+## 👩‍💻 Sobre mim
+
+```js
+const ada = {
+  nome: "Ada Lovelace",
+  curso: "Técnico em Informática para Internet — SENAI Florianópolis",
+  localizacao: "Florianópolis, SC 🇧🇷",
+  idioma: "Português",
+  focoAtual: ["Construir sites e sistemas web", "Cursos extras para me aprimorar"],
+  interesses: ["Web 🌐", "Mobile 📱", "IA 🤖"],
+  frase: "Estou iniciando neste vasto e lindo mundo do desenvolvimento!",
+};
+```
+
+> 💡 Estou começando, mas com **muita vontade de aprender**, construir e evoluir. Cada projeto é um passo novo nessa jornada.
+
+---
+
+## 🛠️ Tecnologias
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E&labelColor=0D1117&color=F7DF1E" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26&labelColor=0D1117&color=E34F26" alt="HTML5"/>
+<img src="https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=1572B6&labelColor=0D1117&color=00F5FF" alt="CSS3"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032&labelColor=0D1117&color=F05032" alt="Git"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=ffffff&labelColor=0D1117&color=7B2FFF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC&labelColor=0D1117&color=007ACC" alt="VS Code"/>
+<img src="https://img.shields.io/badge/Vercel-0D1117?style=for-the-badge&logo=vercel&logoColor=ffffff&labelColor=0D1117&color=ffffff" alt="Vercel"/>
+
+</div>
+
+---
+
+## 🌱 Em foco agora
+
+| 🎯 Estudando | 🔭 Explorando | 🚀 Próximos passos |
+| :--- | :--- | :--- |
+| Lógica de programação | Desenvolvimento **Mobile** | Projetos com **APIs** |
+| JavaScript moderno | **Inteligência Artificial** | Interfaces responsivas |
+| HTML & CSS semânticos | Sistemas web completos | Portfólio de projetos |
+
+---
+
+## ⭐ Projeto em destaque
+
+<div align="center">
+
+<a href="https://github.com/rafaellindemann/agendadodia">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=rafaellindemann&repo=agendadodia&theme=radical&bg_color=0D1117&border_color=00F5FF&title_color=00F5FF&icon_color=FF00E5&text_color=E6EDF3&hide_border=false" alt="Repositório agendadodia"/>
+</a>
+
+</div>
+
+### 📅 agendadodia
+
+Uma página simples para divulgar a **agenda da aula do dia** e deixar à mão os links para **começar a aula voando**! ✈️
+
+- 🔗 **Código:** [github.com/rafaellindemann/agendadodia](https://github.com/rafaellindemann/agendadodia)
+- 🌐 **Online:** [agendadodia.vercel.app](https://agendadodia.vercel.app)
+- 🧰 **Stack:** HTML • CSS • JavaScript • Deploy na Vercel
+
+<div align="center">
+
+<a href="https://agendadodia.vercel.app">
+  <img src="https://img.shields.io/badge/▶_Ver_projeto_online-0D1117?style=for-the-badge&labelColor=0D1117&color=00F5FF" alt="Ver projeto online"/>
+</a>
+<a href="https://github.com/rafaellindemann/agendadodia">
+  <img src="https://img.shields.io/badge/⌨_Ver_código-0D1117?style=for-the-badge&labelColor=0D1117&color=FF00E5" alt="Ver código"/>
+</a>
+
+</div>
+
+---
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=radical&bg_color=0D1117&border_color=00F5FF&title_color=00F5FF&icon_color=FF00E5&text_color=E6EDF3&ring_color=00F5FF&hide_border=false&count_private=true" alt="Estatísticas"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=radical&bg_color=0D1117&border_color=FF00E5&title_color=FF00E5&text_color=E6EDF3&hide_border=false" alt="Linguagens mais usadas"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=SEU-USUARIO&theme=radical&background=0D1117&border=00F5FF&ring=FF00E5&fire=FF00E5&currStreakLabel=00F5FF&sideLabels=FF00E5&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&hide_border=false" alt="Sequência de contribuições"/>
+
+</div>
+
+---
+
+## 📈 Gráfico de contribuições
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SEU-USUARIO&bg_color=0D1117&color=00F5FF&line=FF00E5&point=FFFFFF&area=true&area_color=7B2FFF&hide_border=true&custom_title=Minhas%20contribui%C3%A7%C3%B5es" alt="Gráfico de contribuições" width="100%"/>
+
+</div>
+
+---
+
+## 🏆 Troféus
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SEU-USUARIO&theme=radical&no-bg=true&no-frame=true&row=1&column=7&margin-w=10" alt="Troféus do GitHub"/>
+
+</div>
+
+---
+
+## 🤝 Vamos conversar?
+
+Estou aberta a **aprender com a comunidade**, trocar ideias e colaborar em projetos!
+
+<div align="center">
+
+<a href="https://github.com/SEU-USUARIO">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F5FF&labelColor=0D1117&color=00F5FF" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/SEU-LINKEDIN">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2&labelColor=0D1117&color=0A66C2" alt="LinkedIn"/>
+</a>
+<a href="mailto:SEU-EMAIL@exemplo.com">
+  <img src="https://img.shields.io/badge/E--mail-0D1117?style=for-the-badge&logo=gmail&logoColor=FF00E5&labelColor=0D1117&color=FF00E5" alt="E-mail"/>
+</a>
+
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=FF00E5&center=true&vCenter=true&width=600&lines=%22Todo+grande+dev+j%C3%A1+foi+iniciante.%22+%E2%9C%A8;Obrigada+por+passar+por+aqui!+%F0%9F%92%9C" alt="Mensagem final"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF00E5,50:7B2FFF,100:00F5FF&height=120&section=footer" alt="Rodapé neon" width="100%"/>
+
+</div>
