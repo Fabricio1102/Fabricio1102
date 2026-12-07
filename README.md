@@ -27,7 +27,7 @@
 
 ```js
 const ada = {
-  nome: "Ada Lovelace",
+  nome: "Fabrício",
   curso: "Técnico em Informática para Internet — SENAI Florianópolis",
   localizacao: "Florianópolis, SC 🇧🇷",
   idioma: "Português",
